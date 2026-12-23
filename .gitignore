@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.local
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.jar
+*.war
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
